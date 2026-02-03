@@ -1,0 +1,369 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:03.59,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.27,0:00:17.19,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:55.89,0:00:57.98,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:01:01.85,0:01:04.27,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:26.21,0:01:27.96,Default,,0,0,0,,[tiger snarling]
+Dialogue: 0,0:01:28.01,0:01:30.76,Default,,0,0,0,,Don't tell me, I only work here.
+Dialogue: 0,0:01:42.23,0:01:43.94,Default,,0,0,0,,Hello, handsome.
+Dialogue: 0,0:01:43.98,0:01:46.02,Default,,0,0,0,,It's criminal
+Dialogue: 0,0:01:46.07,0:01:48.57,Default,,0,0,0,,If I had my way,
+Dialogue: 0,0:01:48.61,0:01:51.61,Default,,0,0,0,,'And the humans who did this
+Dialogue: 0,0:01:53.91,0:01:55.41,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:01:57.87,0:02:00.92,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:02:03.25,0:02:04.84,Default,,0,0,0,,Easy, lady.
+Dialogue: 0,0:02:04.88,0:02:07.76,Default,,0,0,0,,'Just relax and go sleepy-bye. '
+Dialogue: 0,0:02:07.80,0:02:09.55,Default,,0,0,0,,I won't...
+Dialogue: 0,0:02:09.59,0:02:11.76,Default,,0,0,0,,...let you hurt...
+Dialogue: 0,0:02:11.80,0:02:13.30,Default,,0,0,0,,...the tiger.
+Dialogue: 0,0:02:13.34,0:02:17.14,Default,,0,0,0,,I wasn't sent here
+Dialogue: 0,0:02:19.10,0:02:21.14,Default,,0,0,0,,[groans]
+Dialogue: 0,0:02:24.52,0:02:26.56,Default,,0,0,0,,Okay, Romeo,
+Dialogue: 0,0:02:26.61,0:02:28.03,Default,,0,0,0,,The zoo's closed.
+Dialogue: 0,0:02:29.07,0:02:30.53,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:02:30.57,0:02:32.70,Default,,0,0,0,,What in the name...
+Dialogue: 0,0:02:32.74,0:02:34.78,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:02:35.95,0:02:37.49,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:02:37.53,0:02:39.03,Default,,0,0,0,,splash
+Dialogue: 0,0:02:40.79,0:02:43.21,Default,,0,0,0,,Nice tiger. Nice tiger.
+Dialogue: 0,0:02:44.04,0:02:45.17,Default,,0,0,0,,[growling]
+Dialogue: 0,0:02:55.51,0:02:57.39,Default,,0,0,0,,[telephone ringing]
+Dialogue: 0,0:02:58.85,0:03:01.35,Default,,0,0,0,,(Bruce on phone)
+Dialogue: 0,0:03:01.39,0:03:02.81,Default,,0,0,0,,Why, no, Master Bruce.
+Dialogue: 0,0:03:02.85,0:03:04.73,Default,,0,0,0,,I, I thought you
+Dialogue: 0,0:03:04.77,0:03:07.61,Default,,0,0,0,,to discuss, uh,
+Dialogue: 0,0:03:07.65,0:03:09.69,Default,,0,0,0,,She should've been here by now.
+Dialogue: 0,0:03:09.73,0:03:12.78,Default,,0,0,0,,I'm so sorry, {\i1} Monsieur{\i0} Wayne.
+Dialogue: 0,0:03:12.82,0:03:15.66,Default,,0,0,0,,to say she'd be delayed.
+Dialogue: 0,0:03:15.70,0:03:19.00,Default,,0,0,0,,She was visiting a friend
+Dialogue: 0,0:03:19.03,0:03:21.82,Default,,0,0,0,,I may be home late, Alfred.
+Dialogue: 0,0:03:22.58,0:03:23.79,Default,,0,0,0,,[engine rumbling]
+Dialogue: 0,0:03:25.62,0:03:28.12,Default,,0,0,0,,(male #1)
+Dialogue: 0,0:03:28.17,0:03:30.25,Default,,0,0,0,,- That tiger was ready to--
+Dialogue: 0,0:03:30.29,0:03:31.96,Default,,0,0,0,,Now, about the woman.
+Dialogue: 0,0:03:32.00,0:03:35.71,Default,,0,0,0,,Oh, yeah. Man, her taste
+Dialogue: 0,0:03:35.76,0:03:37.35,Default,,0,0,0,,The guy looked like an ape.
+Dialogue: 0,0:03:37.38,0:03:38.59,Default,,0,0,0,,(Bruce)
+Dialogue: 0,0:03:40.76,0:03:43.43,Default,,0,0,0,,Uh, sir, uh, this
+Dialogue: 0,0:03:43.47,0:03:45.60,Default,,0,0,0,,- Where is she?
+Dialogue: 0,0:03:45.64,0:03:47.64,Default,,0,0,0,,'I mean, we're talking
+Dialogue: 0,0:03:48.81,0:03:50.90,Default,,0,0,0,,[monkeys screeching]
+Dialogue: 0,0:03:50.94,0:03:53.99,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:04:07.58,0:04:09.92,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:04:09.96,0:04:12.38,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:12.42,0:04:14.38,Default,,0,0,0,,Hey, anybody here?
+Dialogue: 0,0:04:17.34,0:04:19.43,Default,,0,0,0,,[growling]
+Dialogue: 0,0:04:23.64,0:04:24.64,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:04:24.68,0:04:26.77,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:04:29.94,0:04:31.82,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:04:31.86,0:04:34.45,Default,,0,0,0,,(male #2)
+Dialogue: 0,0:04:36.24,0:04:40.12,Default,,0,0,0,,He seems to like you, Miss Kyle.
+Dialogue: 0,0:04:40.16,0:04:42.16,Default,,0,0,0,,Go. It's time
+Dialogue: 0,0:04:43.45,0:04:44.95,Default,,0,0,0,,This is called kidnapping.
+Dialogue: 0,0:04:44.99,0:04:48.08,Default,,0,0,0,,The last I heard,
+Dialogue: 0,0:04:48.12,0:04:49.45,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:04:49.50,0:04:52.34,Default,,0,0,0,,My name is Emile Dorian.
+Dialogue: 0,0:04:52.38,0:04:55.13,Default,,0,0,0,,But that doesn't begin
+Dialogue: 0,0:04:55.17,0:04:57.55,Default,,0,0,0,,(Emile)
+Dialogue: 0,0:04:57.59,0:05:00.34,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:05:00.38,0:05:01.84,Default,,0,0,0,,You've already
+Dialogue: 0,0:05:01.89,0:05:03.98,Default,,0,0,0,,at altering
+Dialogue: 0,0:05:04.01,0:05:05.93,Default,,0,0,0,,'Garth the ape-man. '
+Dialogue: 0,0:05:05.97,0:05:09.97,Default,,0,0,0,,'A simple biform,
+Dialogue: 0,0:05:10.02,0:05:13.11,Default,,0,0,0,,'But Tygrus, ah,
+Dialogue: 0,0:05:13.15,0:05:16.69,Default,,0,0,0,,'I designed him from scratch,
+Dialogue: 0,0:05:16.73,0:05:19.15,Default,,0,0,0,,'I've given him
+Dialogue: 0,0:05:19.19,0:05:20.69,Default,,0,0,0,,'and more. '
+Dialogue: 0,0:05:21.36,0:05:23.20,Default,,0,0,0,,'I love cats. '
+Dialogue: 0,0:05:23.24,0:05:26.79,Default,,0,0,0,,'Their independence,
+Dialogue: 0,0:05:32.33,0:05:36.63,Default,,0,0,0,,That is why I've chosen you for
+Dialogue: 0,0:05:36.67,0:05:39.59,Default,,0,0,0,,Or perhaps I should say,
+Dialogue: 0,0:05:39.63,0:05:41.22,Default,,0,0,0,,Mister, you are crazy.
+Dialogue: 0,0:05:41.26,0:05:43.26,Default,,0,0,0,,Sticks and stones, Miss Kyle.
+Dialogue: 0,0:05:43.30,0:05:44.97,Default,,0,0,0,,Sticks and stones.
+Dialogue: 0,0:05:45.01,0:05:47.39,Default,,0,0,0,,You've already been inoculated
+Dialogue: 0,0:05:47.43,0:05:50.06,Default,,0,0,0,,This shot will further
+Dialogue: 0,0:05:51.77,0:05:53.27,Default,,0,0,0,,(Selina)
+Dialogue: 0,0:05:55.31,0:05:58.02,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:05:58.07,0:06:00.03,Default,,0,0,0,,that turned you
+Dialogue: 0,0:06:03.91,0:06:05.54,Default,,0,0,0,,[bubbling]
+Dialogue: 0,0:06:05.57,0:06:07.74,Default,,0,0,0,,You're right. It's called T-99.
+Dialogue: 0,0:06:07.78,0:06:10.70,Default,,0,0,0,,The brainchild
+Dialogue: 0,0:06:10.75,0:06:12.84,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:06:15.92,0:06:17.26,Default,,0,0,0,,What is it?
+Dialogue: 0,0:06:17.29,0:06:20.34,Default,,0,0,0,,One of the good doctor's
+Dialogue: 0,0:06:20.38,0:06:22.01,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:06:22.05,0:06:24.68,Default,,0,0,0,,Shh. It's okay.
+Dialogue: 0,0:06:24.72,0:06:27.76,Default,,0,0,0,,So, Dorian uses cats
+Dialogue: 0,0:06:27.80,0:06:30.47,Default,,0,0,0,,In a way. He likes cats
+Dialogue: 0,0:06:30.52,0:06:32.27,Default,,0,0,0,,Won't experiment on them.
+Dialogue: 0,0:06:32.31,0:06:35.10,Default,,0,0,0,,When I worked with him,
+Dialogue: 0,0:06:35.15,0:06:37.57,Default,,0,0,0,,Changed their genotypes
+Dialogue: 0,0:06:37.61,0:06:38.90,Default,,0,0,0,,Where can I find him?
+Dialogue: 0,0:06:38.94,0:06:40.44,Default,,0,0,0,,He owns an island off the coast.
+Dialogue: 0,0:06:40.48,0:06:42.44,Default,,0,0,0,,He retired there
+Dialogue: 0,0:06:42.49,0:06:45.29,Default,,0,0,0,,{\i1}protesting his genetic{\i0}
+Dialogue: 0,0:06:45.32,0:06:48.41,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:06:59.84,0:07:01.97,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:07:02.01,0:07:03.51,Default,,0,0,0,,[wings beating]
+Dialogue: 0,0:07:04.34,0:07:06.38,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:07:11.27,0:07:12.60,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:07:19.81,0:07:21.40,Default,,0,0,0,,bang
+Dialogue: 0,0:07:23.07,0:07:25.32,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:07:25.36,0:07:28.41,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:07:36.87,0:07:40.62,Default,,0,0,0,,The doc don't take kindly
+Dialogue: 0,0:07:40.67,0:07:41.80,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:07:42.80,0:07:45.72,Default,,0,0,0,,Garth, bring him downstairs.
+Dialogue: 0,0:07:46.51,0:07:48.01,Default,,0,0,0,,thump
+Dialogue: 0,0:07:48.89,0:07:50.39,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:07:52.56,0:07:54.81,Default,,0,0,0,,(Emile)
+Dialogue: 0,0:07:54.85,0:07:56.60,Default,,0,0,0,,That will be all, Garth.
+Dialogue: 0,0:07:56.64,0:07:58.93,Default,,0,0,0,,Doc, are you sure
+Dialogue: 0,0:07:58.98,0:08:00.27,Default,,0,0,0,,Yes, yes.
+Dialogue: 0,0:08:00.31,0:08:01.44,Default,,0,0,0,,Leave us.
+Dialogue: 0,0:08:01.48,0:08:02.94,Default,,0,0,0,,Now.
+Dialogue: 0,0:08:04.32,0:08:06.07,Default,,0,0,0,,Servants nowadays.
+Dialogue: 0,0:08:06.11,0:08:07.74,Default,,0,0,0,,Tsk, tsk, tsk.
+Dialogue: 0,0:08:07.78,0:08:09.95,Default,,0,0,0,,Where's Selina Kyle?
+Dialogue: 0,0:08:09.99,0:08:11.91,Default,,0,0,0,,Temper, temper, Batman.
+Dialogue: 0,0:08:11.95,0:08:16.33,Default,,0,0,0,,You shall see your Catwoman
+Dialogue: 0,0:08:16.96,0:08:20.01,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:08:22.38,0:08:24.47,Default,,0,0,0,,Selina.
+Dialogue: 0,0:08:28.05,0:08:30.01,Default,,0,0,0,,What have you done to her?
+Dialogue: 0,0:08:32.14,0:08:34.77,Default,,0,0,0,,(Emile)
+Dialogue: 0,0:08:34.81,0:08:38.44,Default,,0,0,0,,I've given her power and grace
+Dialogue: 0,0:08:38.48,0:08:41.19,Default,,0,0,0,,You've made her a monster.
+Dialogue: 0,0:08:41.23,0:08:43.61,Default,,0,0,0,,I believe she would disagree.
+Dialogue: 0,0:08:43.65,0:08:46.40,Default,,0,0,0,,You can't even begin
+Dialogue: 0,0:08:46.44,0:08:49.36,Default,,0,0,0,,A whole new state of being,
+Dialogue: 0,0:08:49.40,0:08:52.53,Default,,0,0,0,,increased speed,
+Dialogue: 0,0:08:53.91,0:08:55.41,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:08:56.58,0:08:57.87,Default,,0,0,0,,creak
+Dialogue: 0,0:08:59.91,0:09:02.00,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:09:03.00,0:09:04.92,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:09:06.84,0:09:09.30,Default,,0,0,0,,Selina, do you know me?
+Dialogue: 0,0:09:09.34,0:09:10.84,Default,,0,0,0,,Batman?
+Dialogue: 0,0:09:12.55,0:09:14.72,Default,,0,0,0,,You'll only confuse her, Batman.
+Dialogue: 0,0:09:14.76,0:09:16.68,Default,,0,0,0,,She's no longer
+Dialogue: 0,0:09:16.72,0:09:18.35,Default,,0,0,0,,No longer even human.
+Dialogue: 0,0:09:18.39,0:09:21.77,Default,,0,0,0,,In fact, she needs
+Dialogue: 0,0:09:21.81,0:09:24.19,Default,,0,0,0,,Reverse the transformation,
+Dialogue: 0,0:09:24.23,0:09:26.69,Default,,0,0,0,,[growling]
+Dialogue: 0,0:09:26.73,0:09:28.32,Default,,0,0,0,,Ah!
+Dialogue: 0,0:09:28.36,0:09:30.45,Default,,0,0,0,,thud
+Dialogue: 0,0:09:32.36,0:09:34.28,Default,,0,0,0,,Good lad, Tygrus.
+Dialogue: 0,0:09:42.96,0:09:46.21,Default,,0,0,0,,Another example of your
+Dialogue: 0,0:09:46.25,0:09:48.00,Default,,0,0,0,,Well, nothing so crude, Batman.
+Dialogue: 0,0:09:48.05,0:09:50.05,Default,,0,0,0,,'Tygrus is the ultimate
+Dialogue: 0,0:09:50.09,0:09:51.30,Default,,0,0,0,,'Superior to any human. '
+Dialogue: 0,0:09:51.34,0:09:54.39,Default,,0,0,0,,[Tygrus growling]
+Dialogue: 0,0:09:57.35,0:09:58.81,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:10:06.06,0:10:08.77,Default,,0,0,0,,Doesn't he remind you
+Dialogue: 0,0:10:08.82,0:10:10.74,Default,,0,0,0,,"Tyger tyger, burning bright
+Dialogue: 0,0:10:10.78,0:10:12.74,Default,,0,0,0,,'in the forests of the night. "'
+Dialogue: 0,0:10:15.57,0:10:18.20,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:10:18.24,0:10:19.70,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:10:23.33,0:10:24.83,Default,,0,0,0,,Tygrus! No!
+Dialogue: 0,0:10:27.29,0:10:29.17,Default,,0,0,0,,Enough, Tygrus.
+Dialogue: 0,0:10:32.97,0:10:34.68,Default,,0,0,0,,Go back to the enclosure.
+Dialogue: 0,0:10:35.14,0:10:37.02,Default,,0,0,0,,Who?
+Dialogue: 0,0:10:37.05,0:10:39.05,Default,,0,0,0,,What am I?
+Dialogue: 0,0:10:39.10,0:10:41.19,Default,,0,0,0,,Selina, come with me.
+Dialogue: 0,0:10:42.35,0:10:44.14,Default,,0,0,0,,I'll find some way to help you.
+Dialogue: 0,0:10:44.19,0:10:45.61,Default,,0,0,0,,Take him outside.
+Dialogue: 0,0:10:47.02,0:10:49.11,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:10:50.98,0:10:54.28,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:10:54.32,0:10:55.82,Default,,0,0,0,,Garth!
+Dialogue: 0,0:10:58.78,0:11:01.24,Default,,0,0,0,,[Tygrus snarling]
+Dialogue: 0,0:11:01.29,0:11:02.50,Default,,0,0,0,,Look out!
+Dialogue: 0,0:11:05.29,0:11:06.79,Default,,0,0,0,,[Batman grunts]
+Dialogue: 0,0:11:08.84,0:11:11.51,Default,,0,0,0,,Interesting,
+Dialogue: 0,0:11:11.55,0:11:14.01,Default,,0,0,0,,is not as dominant as I thought.
+Dialogue: 0,0:11:14.05,0:11:16.30,Default,,0,0,0,,Remove her.
+Dialogue: 0,0:11:16.34,0:11:18.26,Default,,0,0,0,,[Catwoman groaning]
+Dialogue: 0,0:11:22.22,0:11:24.31,Default,,0,0,0,,[growling]
+Dialogue: 0,0:11:27.27,0:11:29.90,Default,,0,0,0,,It's alright.
+Dialogue: 0,0:11:29.94,0:11:33.61,Default,,0,0,0,,Let her go, Dorian
+Dialogue: 0,0:11:33.65,0:11:36.40,Default,,0,0,0,,Her fate
+Dialogue: 0,0:11:36.45,0:11:40.16,Default,,0,0,0,,I want to test Tygrus' reflexes
+Dialogue: 0,0:11:40.20,0:11:42.74,Default,,0,0,0,,And who better
+Dialogue: 0,0:11:47.54,0:11:49.33,Default,,0,0,0,,(Emile)
+Dialogue: 0,0:11:49.38,0:11:50.88,Default,,0,0,0,,before releasing Tygrus.
+Dialogue: 0,0:11:50.92,0:11:53.80,Default,,0,0,0,,If you defeat him
+Dialogue: 0,0:11:53.84,0:11:57.55,Default,,0,0,0,,The antigen to reverse
+Dialogue: 0,0:11:57.59,0:12:00.39,Default,,0,0,0,,How do I know
+Dialogue: 0,0:12:00.43,0:12:02.72,Default,,0,0,0,,You don't.
+Dialogue: 0,0:12:02.76,0:12:05.31,Default,,0,0,0,,The clock is ticking, Batman.
+Dialogue: 0,0:12:05.35,0:12:07.44,Default,,0,0,0,,Good luck. You'll need it.
+Dialogue: 0,0:12:08.40,0:12:10.90,Default,,0,0,0,,[monkey hoots]
+Dialogue: 0,0:12:12.94,0:12:15.40,Default,,0,0,0,,He's all yours, Tygrus.
+Dialogue: 0,0:12:16.32,0:12:17.66,Default,,0,0,0,,[growls]
+Dialogue: 0,0:12:17.70,0:12:19.83,Default,,0,0,0,,He is prey to you, my boy.
+Dialogue: 0,0:12:19.86,0:12:22.78,Default,,0,0,0,,'Of no more concern
+Dialogue: 0,0:12:22.83,0:12:24.29,Default,,0,0,0,,And when he's gone
+Dialogue: 0,0:12:24.33,0:12:27.08,Default,,0,0,0,,nothing will stand in your way.
+Dialogue: 0,0:12:28.71,0:12:31.75,Default,,0,0,0,,[monkey hooting]
+Dialogue: 0,0:12:35.13,0:12:37.05,Default,,0,0,0,,[growling]
+Dialogue: 0,0:12:40.13,0:12:43.18,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:45.93,0:12:47.43,Default,,0,0,0,,boom
+Dialogue: 0,0:12:48.56,0:12:51.61,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:12:56.57,0:12:58.66,Default,,0,0,0,,Argh!
+Dialogue: 0,0:13:06.08,0:13:07.29,Default,,0,0,0,,Don't be difficult.
+Dialogue: 0,0:13:07.33,0:13:10.00,Default,,0,0,0,,It's for your own good.
+Dialogue: 0,0:13:10.04,0:13:11.58,Default,,0,0,0,,Think how wonderful it will be
+Dialogue: 0,0:13:11.63,0:13:13.84,Default,,0,0,0,,once this inoculation
+Dialogue: 0,0:13:13.88,0:13:16.09,Default,,0,0,0,,'You'll be so much more
+Dialogue: 0,0:13:18.80,0:13:20.39,Default,,0,0,0,,(Catwoman)
+Dialogue: 0,0:13:21.68,0:13:24.02,Default,,0,0,0,,No need to do it that way.
+Dialogue: 0,0:13:24.05,0:13:27.22,Default,,0,0,0,,I... I won't fight you.
+Dialogue: 0,0:13:27.27,0:13:29.86,Default,,0,0,0,,You've made
+Dialogue: 0,0:13:31.65,0:13:33.11,Default,,0,0,0,,Don't trust her, doc.
+Dialogue: 0,0:13:35.73,0:13:36.94,Default,,0,0,0,,bang
+Dialogue: 0,0:13:36.98,0:13:38.81,Default,,0,0,0,,(Garth)
+Dialogue: 0,0:13:39.69,0:13:41.44,Default,,0,0,0,,Never mind. We'll find her.
+Dialogue: 0,0:13:41.49,0:13:44.20,Default,,0,0,0,,This is an island after all.
+Dialogue: 0,0:13:44.24,0:13:47.33,Default,,0,0,0,,[growling]
+Dialogue: 0,0:13:48.91,0:13:51.00,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:52.42,0:13:54.51,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:13:55.83,0:13:57.92,Default,,0,0,0,,thud
+Dialogue: 0,0:14:08.56,0:14:09.69,Default,,0,0,0,,bang
+Dialogue: 0,0:14:11.43,0:14:13.47,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:14.44,0:14:16.36,Default,,0,0,0,,No!
+Dialogue: 0,0:14:17.36,0:14:19.57,Default,,0,0,0,,So, you can talk.
+Dialogue: 0,0:14:19.61,0:14:21.95,Default,,0,0,0,,My father taught me.
+Dialogue: 0,0:14:21.99,0:14:24.20,Default,,0,0,0,,Your father was a test tube.
+Dialogue: 0,0:14:24.24,0:14:27.45,Default,,0,0,0,,He told me to destroy you,
+Dialogue: 0,0:14:27.49,0:14:31.12,Default,,0,0,0,,And when you're gone
+Dialogue: 0,0:14:31.16,0:14:33.04,Default,,0,0,0,,I wouldn't count on it.
+Dialogue: 0,0:14:34.75,0:14:37.13,Default,,0,0,0,,That cable should
+Dialogue: 0,0:14:37.17,0:14:38.80,Default,,0,0,0,,bang
+Dialogue: 0,0:14:40.13,0:14:41.59,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:14:42.67,0:14:44.17,Default,,0,0,0,,snap
+Dialogue: 0,0:14:47.01,0:14:48.93,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:14:53.56,0:14:55.06,Default,,0,0,0,,[creature squeaking]
+Dialogue: 0,0:15:02.19,0:15:04.07,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:15:04.11,0:15:07.20,Default,,0,0,0,,[growling]
+Dialogue: 0,0:15:13.29,0:15:15.71,Default,,0,0,0,,swoosh swoosh swoosh
+Dialogue: 0,0:15:25.38,0:15:27.47,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:15:34.18,0:15:36.22,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:36.27,0:15:38.36,Default,,0,0,0,,[growling]
+Dialogue: 0,0:15:39.69,0:15:42.78,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:47.24,0:15:49.33,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:15:54.50,0:15:56.21,Default,,0,0,0,,Ah!
+Dialogue: 0,0:15:56.25,0:15:58.34,Default,,0,0,0,,[growling]
+Dialogue: 0,0:16:02.71,0:16:04.17,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:05.38,0:16:06.38,Default,,0,0,0,,[groans]
+Dialogue: 0,0:16:06.42,0:16:08.46,Default,,0,0,0,,[growls]
+Dialogue: 0,0:16:09.05,0:16:11.76,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:16:12.60,0:16:14.64,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:16:15.98,0:16:18.07,Default,,0,0,0,,[Batman grunts]
+Dialogue: 0,0:16:27.78,0:16:30.62,Default,,0,0,0,,[leaves rustling]
+Dialogue: 0,0:16:30.66,0:16:31.87,Default,,0,0,0,,Batman.
+Dialogue: 0,0:16:34.91,0:16:37.37,Default,,0,0,0,,- You're hurt.
+Dialogue: 0,0:16:37.41,0:16:39.37,Default,,0,0,0,,How did you get away
+Dialogue: 0,0:16:39.42,0:16:40.84,Default,,0,0,0,,He didn't try to stop me.
+Dialogue: 0,0:16:40.88,0:16:43.51,Default,,0,0,0,,He knows
+Dialogue: 0,0:16:43.54,0:16:44.63,Default,,0,0,0,,What is it?
+Dialogue: 0,0:16:44.67,0:16:46.76,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:47.76,0:16:49.72,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:16:49.76,0:16:51.85,Default,,0,0,0,,[growling]
+Dialogue: 0,0:16:53.26,0:16:55.72,Default,,0,0,0,,Stop, Tygrus! Don't hurt him.
+Dialogue: 0,0:16:55.77,0:16:57.10,Default,,0,0,0,,Why?
+Dialogue: 0,0:16:57.14,0:16:58.89,Default,,0,0,0,,Batman's done nothing to you.
+Dialogue: 0,0:16:58.94,0:17:02.19,Default,,0,0,0,,He's my enemy
+Dialogue: 0,0:17:02.23,0:17:03.57,Default,,0,0,0,,When I prove I'm best
+Dialogue: 0,0:17:03.61,0:17:05.07,Default,,0,0,0,,you'll be mine.
+Dialogue: 0,0:17:05.11,0:17:07.66,Default,,0,0,0,,No, I can't be won
+Dialogue: 0,0:17:07.69,0:17:09.94,Default,,0,0,0,,But my father said--
+Dialogue: 0,0:17:09.99,0:17:11.70,Default,,0,0,0,,He's wrong!
+Dialogue: 0,0:17:11.74,0:17:13.58,Default,,0,0,0,,Search your feelings, Tygrus.
+Dialogue: 0,0:17:13.62,0:17:15.71,Default,,0,0,0,,'You know he's wrong. '
+Dialogue: 0,0:17:18.45,0:17:21.50,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:17:28.84,0:17:33.26,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:33.30,0:17:35.64,Default,,0,0,0,,I am ashamed of you.
+Dialogue: 0,0:17:35.68,0:17:37.89,Default,,0,0,0,,Father, please.
+Dialogue: 0,0:17:37.93,0:17:40.27,Default,,0,0,0,,Twenty years of work
+Dialogue: 0,0:17:40.31,0:17:41.77,Default,,0,0,0,,You should have killed Batman.
+Dialogue: 0,0:17:41.81,0:17:43.40,Default,,0,0,0,,Torn him limb from limb.
+Dialogue: 0,0:17:43.44,0:17:45.99,Default,,0,0,0,,Why? He is not food.
+Dialogue: 0,0:17:46.02,0:17:47.98,Default,,0,0,0,,And he is not my enemy.
+Dialogue: 0,0:17:48.03,0:17:49.99,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:17:50.03,0:17:51.36,Default,,0,0,0,,I'm not his enemy.
+Dialogue: 0,0:17:51.40,0:17:53.78,Default,,0,0,0,,All I want is the antigen...
+Dialogue: 0,0:17:53.82,0:17:55.32,Default,,0,0,0,,...and you.
+Dialogue: 0,0:17:55.37,0:17:57.46,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:02.12,0:18:04.75,Default,,0,0,0,,thud thud
+Dialogue: 0,0:18:04.79,0:18:06.21,Default,,0,0,0,,Tygrus, stop him.
+Dialogue: 0,0:18:06.25,0:18:07.96,Default,,0,0,0,,He'll take me away from you.
+Dialogue: 0,0:18:08.00,0:18:10.54,Default,,0,0,0,,This is out
+Dialogue: 0,0:18:10.59,0:18:11.88,Default,,0,0,0,,He's broken the law.
+Dialogue: 0,0:18:11.93,0:18:14.43,Default,,0,0,0,,Committed crimes
+Dialogue: 0,0:18:17.10,0:18:18.60,Default,,0,0,0,,It doesn't matter.
+Dialogue: 0,0:18:18.64,0:18:19.98,Default,,0,0,0,,He's my father.
+Dialogue: 0,0:18:20.02,0:18:21.48,Default,,0,0,0,,'He gave me life. '
+Dialogue: 0,0:18:21.52,0:18:23.02,Default,,0,0,0,,Batman.
+Dialogue: 0,0:18:24.27,0:18:25.81,Default,,0,0,0,,This is your fault.
+Dialogue: 0,0:18:25.86,0:18:27.28,Default,,0,0,0,,You've ruined him!
+Dialogue: 0,0:18:27.86,0:18:29.36,Default,,0,0,0,,[gun cocks]
+Dialogue: 0,0:18:30.15,0:18:31.53,Default,,0,0,0,,No!
+Dialogue: 0,0:18:31.57,0:18:32.70,Default,,0,0,0,,bang
+Dialogue: 0,0:18:34.32,0:18:35.53,Default,,0,0,0,,Let go!
+Dialogue: 0,0:18:35.57,0:18:37.86,Default,,0,0,0,,I won't have this insolence,
+Dialogue: 0,0:18:37.91,0:18:41.16,Default,,0,0,0,,I made you,
+Dialogue: 0,0:18:41.20,0:18:43.16,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:43.21,0:18:44.38,Default,,0,0,0,,[roars]
+Dialogue: 0,0:18:44.42,0:18:45.92,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:18:48.38,0:18:50.34,Default,,0,0,0,,Stop!
+Dialogue: 0,0:18:50.38,0:18:52.09,Default,,0,0,0,,Tygrus!
+Dialogue: 0,0:18:52.13,0:18:53.63,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:54.22,0:18:55.35,Default,,0,0,0,,thud
+Dialogue: 0,0:18:59.31,0:19:00.35,Default,,0,0,0,,[fire blazing]
+Dialogue: 0,0:19:00.39,0:19:03.35,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:03.39,0:19:05.89,Default,,0,0,0,,[growling]
+Dialogue: 0,0:19:06.44,0:19:08.11,Default,,0,0,0,,No!
+Dialogue: 0,0:19:14.11,0:19:15.82,Default,,0,0,0,,I only wanted you to be strong.
+Dialogue: 0,0:19:15.86,0:19:18.70,Default,,0,0,0,,To show no weakness, no pity.
+Dialogue: 0,0:19:19.53,0:19:22.41,Default,,0,0,0,,As you wish, father!
+Dialogue: 0,0:19:23.70,0:19:25.79,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:27.96,0:19:29.59,Default,,0,0,0,,Tygrus!
+Dialogue: 0,0:19:29.63,0:19:32.72,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:19:35.01,0:19:38.10,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:19:41.56,0:19:43.65,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:19:47.27,0:19:50.36,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:54.07,0:19:56.16,Default,,0,0,0,,Tygrus didn't deserve this.
+Dialogue: 0,0:19:58.57,0:20:00.82,Default,,0,0,0,,No need for tears yet, Selina.
+Dialogue: 0,0:20:04.00,0:20:07.09,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:20:20.43,0:20:21.64,Default,,0,0,0,,Father needs help.
+Dialogue: 0,0:20:21.68,0:20:23.52,Default,,0,0,0,,You will help him, won't you?
+Dialogue: 0,0:20:23.56,0:20:25.02,Default,,0,0,0,,Yes.
+Dialogue: 0,0:20:25.06,0:20:28.02,Default,,0,0,0,,Batwing, standard evac,
+Dialogue: 0,0:20:30.06,0:20:31.81,Default,,0,0,0,,Batman, the antidote.
+Dialogue: 0,0:20:31.86,0:20:33.90,Default,,0,0,0,,I'll be stuck like this forever.
+Dialogue: 0,0:20:36.11,0:20:37.82,Default,,0,0,0,,Would that be so bad?
+Dialogue: 0,0:20:37.86,0:20:40.07,Default,,0,0,0,,You could stay here, with me.
+Dialogue: 0,0:20:40.11,0:20:41.99,Default,,0,0,0,,Oh, Tygrus.
+Dialogue: 0,0:20:42.03,0:20:43.41,Default,,0,0,0,,I can't live like this.
+Dialogue: 0,0:20:43.45,0:20:45.41,Default,,0,0,0,,I have to be human again.
+Dialogue: 0,0:20:49.04,0:20:50.92,Default,,0,0,0,,Goodbye, Selina.
+Dialogue: 0,0:21:04.68,0:21:06.06,Default,,0,0,0,,Wait.
+Dialogue: 0,0:21:06.10,0:21:08.02,Default,,0,0,0,,Won't you come with us?
+Dialogue: 0,0:21:08.06,0:21:10.23,Default,,0,0,0,,There's nothing for you here.
+Dialogue: 0,0:21:10.27,0:21:12.73,Default,,0,0,0,,There's nothing for me anywhere.
+Dialogue: 0,0:21:12.77,0:21:14.86,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:21:21.78,0:21:25.03,Default,,0,0,0,,{\i1}(Batman){\i0}
+Dialogue: 0,0:21:25.08,0:21:27.62,Default,,0,0,0,,{\i1}"in the forests of the night{\i0}
+Dialogue: 0,0:21:30.46,0:21:32.88,Default,,0,0,0,,{\i1}"what immortal hand or eye{\i0}
+Dialogue: 0,0:21:32.92,0:21:36.30,Default,,0,0,0,,{\i1}dare frame{\i0}
+Dialogue: 0,0:21:42.01,0:21:44.55,Default,,0,0,0,,[theme music]
